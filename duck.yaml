@@ -1,0 +1,7 @@
+# Dataset config for Ultralytics YOLO
+path: data/duck
+train: images/train
+val: images/val
+
+names:
+  0: rubber_duck
